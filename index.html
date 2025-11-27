@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercicio09</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+    @theme {
+        --color-clifford: #da373d;
+      }
+    </style>
+</head>
+
+<body>
+  <header class="bg-blue-500 p-6 border-b-4 border-amber-500">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center">
+      <h1 class="text-2xl font-extrabold">Humberto Gessinger</h1>
+      <nav>
+        <ul class="flex gap-4 font-semibold">
+          <li><a class="bg-blue-600 hover:bg-blue-700 px-5 py-1 rounded text-xl" href="#hero">Sobre</a></li>
+          <li><a class="bg-blue-600 hover:bg-blue-700 px-5 py-1 rounded text-xl" href="#contato">contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section>
+      <img class="w-full" src="/img/banner.png" alt="banner">
+      <div id="hero" class="flex flex-col xl:flex-row items-center bg-red-800">
+        <img class="w-full md:w-3xl lg:w-xl xl:w-5xl" src="/img/humberto.jpg" alt="humberto gessinger segurando o baixo">
+        <div class="flex flex-col gap-10 text-white text-lg w-full p-4 xl:w-3xl mx-auto">
+          <p><strong>Humberto Gessinger</strong> é um cantor, compositor, baixista, multi-instrumentista e escritor
+            brasileiro. É especialmente conhecido por ter fundado a banda <strong>Engenheiros do Hawaii</strong>, na
+            qual tocou de 1985 até 2008.</p>
+          <p>Desde então <strong>Humberto Gessinger</strong> segue carreira solo, compondo, lançando álbuns e com turnê por todo o Brasil. Em 2025, em comemoração aos 20 anos do lançamento do <strong>Acústico MTV</strong>, Humberto
+            segue com a turnê do álbum <strong>Revendo O Que Nunca Foi Visto</strong>.</p>
+          <a class="bg-blue-500 hover:bg-blue-700 rounded px-4 py-2 w-[200px] text-center"
+            href="https://humbertogessinger.com.br/" target="_blank" title="clique aqui">Seguir para o site</a>
+        </div>
+      </div>
+    </section>
+    <section class="bg-red-800">
+      <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/691kGDBO2A0Ba2omXqPxeo?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </section>
+    <footer id="contato" class="bg-blue-500 p-8 border-t-4 border-amber-500">
+      <div class="max-w-7xl mx-auto text-white">
+        <h2 class="text-2xl font-bold text-center mb-6">Siga Humberto Gessinger</h2>
+
+        <div class="flex justify-center gap-8 text-sm md:text-lg font-semibold">
+          <a href="https://www.instagram.com/1gessinger/?hl=pt-br" target="_blank"
+            class="hover:text-amber-300 transition">
+            Instagram
+          </a>
+          <a href="https://open.spotify.com/intl-pt/artist/4A4HpNHrbu2nzPyIGFTaJ5" target="_blank"
+            class="hover:text-amber-300 transition">
+            Spotify
+          </a>
+          <a href="https://www.youtube.com/humbertogessinger" target="_blank" class="hover:text-amber-300 transition">
+            YouTube
+          </a>
+          <a href="https://x.com/1bertoGessinger" target="_blank" class="hover:text-amber-300 transition">
+            X (Twitter)
+          </a>
+        </div>
+        <p class="text-center text-sm mt-6 opacity-80">
+          © 2025 - Página criada por Ricardo Rocha como exercício de estudo
+        </p>
+      </div>
+    </footer>
+
+  </main>
+</body>
+
+</html>
